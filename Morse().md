@@ -49,4 +49,5 @@ while True:
 ```
 
 [Linux Example.zip](https://github.com/cornusandu/Encoder/files/14151589/Linux.Example.zip)
+
 [Windows Example.zip](https://github.com/cornusandu/Encoder/files/14151594/Windows.Example.zip)
